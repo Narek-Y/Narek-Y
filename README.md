@@ -1,41 +1,67 @@
 <div align="center">
 
-# Narek Yayloyan
+<img src="assets/header.svg" alt="Narek Yayloyan — apps, websites, Arduino" width="100%" />
 
-### Building apps, websites, and Arduino projects
+<br />
 
-[![NotchDesk](https://img.shields.io/badge/macOS-NotchDesk-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Narek-Y/NotchDesk)
-[![LPFA](https://img.shields.io/badge/Web-LPFA-2563eb?style=for-the-badge&logo=react&logoColor=white)](https://github.com/Narek-Y/LPFA)
+[![NotchDesk](https://img.shields.io/badge/Explore-NotchDesk-172554?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Narek-Y/NotchDesk)
+[![LPFA](https://img.shields.io/badge/Explore-LPFA-2563eb?style=for-the-badge&logo=react&logoColor=white)](https://github.com/Narek-Y/LPFA)
 
 </div>
 
-## About me
+## Hello
 
-I build projects that bring software and hardware together. My work includes a native macOS dashboard, React websites, and Arduino games and devices. I enjoy making interfaces that are clear and useful, then testing them on real hardware.
+I’m Narek. I make native apps, web interfaces, and Arduino devices. I like projects that connect a useful idea with something you can see and try.
 
-## Featured projects
+## Selected work
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [NotchDesk](https://github.com/Narek-Y/NotchDesk) | A macOS notch dashboard for music controls, Codex activity, calendar events, files, and a camera preview. | Swift, SwiftUI, AppKit |
-| [LPFA](https://github.com/Narek-Y/LPFA) | Medical service website projects with treatment pages, clinic information, and design materials. | JavaScript, React, CSS |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## What I use
+### [NotchDesk →](https://github.com/Narek-Y/NotchDesk)
 
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+A native macOS panel at the top of the screen for music, Codex activity, calendar events, and a file tray.
 
-## Arduino projects
+`Swift` `SwiftUI` `AppKit`
 
-I have built an OLED game collection with Pong, Snake, Dodger, and Breakout, plus a keypad safe that uses a servo and EEPROM. I plan to share these projects with setup details and hardware photos.
+[See the app and preview](https://github.com/Narek-Y/NotchDesk#readme)
+
+</td>
+<td width="50%" valign="top">
+
+### [LPFA →](https://github.com/Narek-Y/LPFA)
+
+A collection of medical service website projects, with clinic and treatment pages, source code, and design slides.
+
+`JavaScript` `React` `CSS`
+
+[Explore the source](https://github.com/Narek-Y/LPFA)
+
+</td>
+</tr>
+</table>
+
+## Hardware projects
+
+My Arduino work includes an OLED game collection with Pong, Snake, Dodger, and Breakout, plus a keypad safe with a servo lock and EEPROM code storage. I’m preparing photos and setup notes before publishing these projects.
+
+## Tools I use
+
+<div align="center">
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+![React](https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
 
 ---
 
 <div align="center">
 
-[Explore my repositories](https://github.com/Narek-Y?tab=repositories)
+[All repositories](https://github.com/Narek-Y?tab=repositories)
 
 </div>
