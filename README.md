@@ -4,16 +4,19 @@
 
 <br />
 
-[![NotchDesk](https://img.shields.io/badge/Explore-NotchDesk-172554?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Narek-Y/NotchDesk)
-[![LPFA](https://img.shields.io/badge/Explore-LPFA-2563eb?style=for-the-badge&logo=react&logoColor=white)](https://github.com/Narek-Y/LPFA)
+<a href="https://github.com/Narek-Y/NotchDesk"><img src="assets/notchdesk.svg" alt="Explore NotchDesk" width="180" /></a>
+<a href="https://github.com/Narek-Y/LPFA"><img src="assets/lpfa.svg" alt="Explore LPFA" width="180" /></a>
+<a href="https://zevraprep.com"><img src="assets/zevraprep.svg" alt="Visit ZevraPrep" width="180" /></a>
 
 </div>
 
 ## Hello
 
-I’m Narek. I make native apps, web interfaces, and Arduino devices. I like projects that connect a useful idea with something you can see and try.
+I’m Narek, CEO of [ZevraPrep](https://zevraprep.com). I make native apps, web interfaces, and Arduino devices. I like projects that connect a useful idea with something you can see and try.
 
 ## Selected work
+
+ZevraPrep is my education project at [zevraprep.com](https://zevraprep.com). The projects below show my macOS and web development work.
 
 <table>
 <tr>
